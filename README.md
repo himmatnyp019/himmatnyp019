@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Himmat👋</h1>
 
 <p align="center">
-  <b>Full-Stack Developer | PWA & TWA Builder | Future AI & Quant Engineer</b>
+  <b>Full-Stack Developer | Python | Future AI & Quant Engineer</b>
 </p>
 
 <p align="center">
